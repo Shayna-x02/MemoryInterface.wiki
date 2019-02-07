@@ -1,4 +1,3 @@
-## MemoryInterface
 You may of course use this class and its code however you like. However there is a **intended** way to use this class which is primarily based on my personal structure. The class itself is built to compliment said structure.
 
 ***
@@ -17,6 +16,8 @@ You may of course use this class and its code however you like. However there is
 ***
 
 If you've followed the above guidelines, you should end up with a class that looks somewhat similar to this example class.
+
+_Ideally, separate the declarations and definitions into their respective header and source files. This wasn't done for the sake of compactness._
 
 ```cpp 
 class GameHack : public MemoryInterface {
